@@ -147,7 +147,7 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
     <p>I build websites and mobile apps from the first idea to release. I make cross-platform apps with Flutter, including my own Notebook app.</p>
     <div class="actions">
       <a class="cta glass-btn" href="#contact">Get In Touch</a>
-      <a class="cta glass-btn" id="apk" href="Notebook.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Download APK</a>
+      <a class="cta glass-btn" id="apk" href="Notebook.apk" download data-umami-event="download-apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Download APK</a>
     </div>
     <p class="appnote">Notebook is my Flutter app for Android. Write notes, group them in notebooks, pin the important ones and keep a trash for second thoughts.</p>
     <div class="marquee" aria-hidden="true"><div class="track" id="track">
@@ -263,5 +263,6 @@ document.querySelectorAll('.glass').forEach(function(el){
   els.forEach(function(el){io.observe(el);});
 })();
 </script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e9aa34b4-46f5-4f3f-8f17-2de0d9f5a1a3"></script>
 </body>
 </html>
