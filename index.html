@@ -79,39 +79,39 @@ p{margin:30px 0 0;max-width:520px;font-size:15px;line-height:1.55;color:var(--mu
 .eco-heading h2{margin:0;font-size:clamp(27px,4.2vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.08}
 .eco-heading p{margin:13px auto 0;max-width:560px;font-size:14px;color:rgba(255,255,255,.7)}
 .glass.eco-board{width:100%;max-width:1080px;min-width:0;padding:17px 18px 14px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.32);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
-.eco-board-top,.eco-board-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;color:rgba(255,255,255,.48);font-size:9px;font-weight:700;letter-spacing:.13em}
+.eco-board-top,.eco-board-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;color:rgba(255,255,255,.48);font-size:9px;font-weight:700;letter-spacing:.13em}
 .eco-board-label{display:flex;align-items:center;gap:8px}
 .eco-board-label i{width:7px;height:7px;border-radius:50%;background:#b7ff3c;box-shadow:0 0 10px #b7ff3c}
 .eco-board-meta{display:flex;align-items:center;gap:10px}
 .eco-board-meta b{padding:5px 8px;border:1px solid rgba(183,255,60,.2);border-radius:20px;color:#c5ff72;font-size:8px}
 .eco-scroll{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:rgba(183,255,60,.35) transparent;overscroll-behavior-x:contain}
-.eco-canvas{position:relative;width:980px;height:530px;margin:0 auto}
+.eco-canvas{position:relative;width:100%;max-width:980px;aspect-ratio:980/530;height:auto;margin:0 auto}
 .eco-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .eco-wire-lines path{stroke-dasharray:5 7;opacity:.72}
 .eco-wire-pulses path{stroke-dasharray:3 18;animation:eco-wire-travel 3.8s linear infinite;filter:drop-shadow(0 0 4px #b7ff3c)}
 @keyframes eco-wire-travel{to{stroke-dashoffset:-84}}
-.glass.eco-node{position:absolute;z-index:1;width:100px;height:60px;padding:6px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.25);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.glass.eco-node{position:absolute;z-index:1;width:clamp(72px,10.2%,100px);height:clamp(54px,11.4%,60px);padding:6px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.25);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .25s,border-color .25s,box-shadow .25s}
 .glass.eco-node:hover{transform:translateY(-4px) scale(1.025);border-color:rgba(183,255,60,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 30px rgba(0,0,0,.35),0 0 22px rgba(183,255,60,.1)}
 .eco-node img,.eco-node svg{width:16px;height:16px;display:block;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(0,0,0,.3))}
 .eco-node strong{font-size:9px;font-weight:650;line-height:1.1}
 .eco-node small{font-size:7px;line-height:1.2;color:rgba(255,255,255,.55)}
 .eco-node-icon{width:16px;height:16px;display:block}
 .eco-node-icon svg{width:100%;height:100%}
-.eco-human{left:48px;top:235px;border-color:rgba(183,255,60,.45)!important;background:linear-gradient(145deg,rgba(183,255,60,.17),rgba(255,255,255,.045))!important}
+.eco-human{left:4.898%;top:44.34%;border-color:rgba(183,255,60,.45)!important;background:linear-gradient(145deg,rgba(183,255,60,.17),rgba(255,255,255,.045))!important}
 .eco-human-icon,.eco-brain-icon{color:#c5ff72}
-.eco-brain{left:225px;top:235px}
-.eco-chatgpt{left:425px;top:64px}
-.eco-claude{left:425px;top:184px}
-.eco-python{left:425px;top:304px}
-.eco-n8n{left:425px;top:424px}
-.eco-html{left:640px;top:115px}
-.eco-css{left:640px;top:245px}
-.eco-js{left:640px;top:375px}
-.eco-github{left:830px;top:155px}
-.eco-vercel{left:830px;top:285px}
-.eco-gmail{left:830px;top:415px}
+.eco-brain{left:22.959%;top:44.34%}
+.eco-chatgpt{left:43.367%;top:12.075%}
+.eco-claude{left:43.367%;top:34.717%}
+.eco-python{left:43.367%;top:57.358%}
+.eco-n8n{left:43.367%;top:80%}
+.eco-html{left:65.306%;top:21.698%}
+.eco-css{left:65.306%;top:46.226%}
+.eco-js{left:65.306%;top:70.755%}
+.eco-github{left:84.694%;top:29.245%}
+.eco-vercel{left:84.694%;top:53.774%}
+.eco-gmail{left:84.694%;top:78.302%}
 .eco-board-bottom{padding-top:12px;border-top:1px solid rgba(255,255,255,.09);font-size:8px;letter-spacing:.1em}
-@media(max-width:680px){.ecosystem{padding:66px 14px 78px;gap:20px}.glass.eco-board{padding:14px 12px 12px;border-radius:22px}.eco-canvas{margin:0;width:980px}.eco-board-top,.eco-board-bottom{font-size:8px}.eco-board-meta{gap:6px}}
+@media(max-width:680px){.ecosystem{padding:66px 14px 78px;gap:20px}.glass.eco-board{padding:14px 12px 12px;border-radius:22px}.eco-canvas{margin:0;width:980px;max-width:none;height:530px;aspect-ratio:auto}.eco-board-top,.eco-board-bottom{font-size:8px}.eco-board-meta{gap:6px}}
 @media(prefers-reduced-motion:reduce){.eco-wire-pulses path{animation:none;stroke-dasharray:none;opacity:.45}.glass.eco-node{transition:none}}
 
 .skills{position:relative;overflow:hidden;isolation:isolate;padding:96px 20px 120px;display:flex;flex-direction:column;align-items:center;gap:22px}
@@ -150,7 +150,6 @@ a.ccard.glass::after{left:18%;right:18%;height:1px;opacity:.5}
 a.ccard.glass:hover{transform:translateY(-4px);background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 24px rgba(0,0,0,.28)}
 a.ccard:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .ccard img,.ccard svg{width:22px;height:22px;display:block;flex:none;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.16))}
-.ccard span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .ccard span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .ccard b{display:block;font-weight:500;font-size:17px}
 .ccard small{display:block;margin-top:3px;font-size:13px;color:rgba(255,255,255,.8);overflow-wrap:anywhere}
@@ -258,7 +257,7 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
     <h2 id="ecosystem-title">Connected ideas. Real outcomes.</h2>
     <p>A snapshot of the tools in my creative and development workflow.</p>
   </div>
-  <div class="glass eco-board" aria-label="Single-card node workflow diagram">
+  <div class="glass eco-board" role="group" aria-label="Single-card node workflow diagram">
     <div class="eco-board-top">
       <span class="eco-board-label"><i></i> WORKFLOW MAP</span>
       <span class="eco-board-meta">PERSONAL TECH STACK <b>12 NODES</b></span>
