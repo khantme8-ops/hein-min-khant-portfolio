@@ -80,6 +80,7 @@
     const question = input.value.trim();
     if (!question || sendButton.disabled) return;
 
+    if (conversation.length >= 12) conversation.splice(0, 2);
     input.value = "";
     addMessage(question, "user", false);
     conversation.push({ role: "user", text: question });
@@ -92,7 +93,7 @@
       const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: conversation.slice(-12) })
+        body: JSON.stringify({ messages: conversation })
       });
 
       const result = await response.json().catch(() => ({}));
@@ -104,7 +105,6 @@
       }
 
       conversation.push({ role: "model", text: result.reply });
-      if (conversation.length > 12) conversation.splice(0, conversation.length - 12);
       addMessage(result.reply, "assistant", false);
     } catch (error) {
       conversation.pop();
