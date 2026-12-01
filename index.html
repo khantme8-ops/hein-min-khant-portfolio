@@ -68,7 +68,7 @@ p{margin:30px 0 0;max-width:520px;font-size:15px;line-height:1.55;color:var(--mu
 .cta.glass-btn svg{width:16px;height:16px;flex:none}
 @media (max-width:560px){nav{gap:20px}nav a{font-size:15px}p{font-size:14px}}
 
-/* Single-card n8n-inspired liquid-glass ecosystem */
+/* Single-card responsive n8n-inspired liquid-glass ecosystem */
 .ecosystem{position:relative;isolation:isolate;overflow:hidden;padding:82px 20px 96px;display:flex;flex-direction:column;align-items:center;gap:25px}
 .ecosystem::before,.ecosystem::after{content:"";position:absolute;z-index:-1;width:34vmax;height:34vmax;border-radius:50%;filter:blur(100px);opacity:.13;pointer-events:none}
 .ecosystem::before{left:-18vmax;top:15%;background:#aaff42}
@@ -78,42 +78,30 @@ p{margin:30px 0 0;max-width:520px;font-size:15px;line-height:1.55;color:var(--mu
 .eco-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#b7ff3c;box-shadow:0 0 12px #b7ff3c}
 .eco-heading h2{margin:0;font-size:clamp(27px,4.2vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.08}
 .eco-heading p{margin:13px auto 0;max-width:560px;font-size:14px;color:rgba(255,255,255,.7)}
-.glass.eco-board{width:100%;max-width:1080px;min-width:0;padding:17px 18px 14px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.32);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.glass.eco-board{width:100%;max-width:900px;min-width:0;padding:16px 18px 13px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.32);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
 .eco-board-top,.eco-board-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;color:rgba(255,255,255,.48);font-size:9px;font-weight:700;letter-spacing:.13em}
 .eco-board-label{display:flex;align-items:center;gap:8px}
 .eco-board-label i{width:7px;height:7px;border-radius:50%;background:#b7ff3c;box-shadow:0 0 10px #b7ff3c}
 .eco-board-meta{display:flex;align-items:center;gap:10px}
 .eco-board-meta b{padding:5px 8px;border:1px solid rgba(183,255,60,.2);border-radius:20px;color:#c5ff72;font-size:8px}
-.eco-scroll{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:rgba(183,255,60,.35) transparent;overscroll-behavior-x:contain}
-.eco-canvas{position:relative;width:980px;height:530px;margin:0 auto}
-.eco-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.eco-wire-lines path{stroke-dasharray:5 7;opacity:.72}
-.eco-wire-pulses path{stroke-dasharray:3 18;animation:eco-wire-travel 3.8s linear infinite;filter:drop-shadow(0 0 4px #b7ff3c)}
-@keyframes eco-wire-travel{to{stroke-dashoffset:-84}}
-.glass.eco-node{position:absolute;z-index:1;width:140px;height:82px;padding:10px 9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;border-radius:17px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.25);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .25s,border-color .25s,box-shadow .25s}
-.glass.eco-node:hover{transform:translateY(-4px) scale(1.025);border-color:rgba(183,255,60,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 30px rgba(0,0,0,.35),0 0 22px rgba(183,255,60,.1)}
-.eco-node img,.eco-node svg{width:25px;height:25px;display:block;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(0,0,0,.3))}
-.eco-node strong{font-size:12px;font-weight:650;line-height:1.1}
-.eco-node small{font-size:9px;line-height:1.2;color:rgba(255,255,255,.55)}
-.eco-node-icon{width:25px;height:25px;display:block}
+.eco-canvas{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,68px);gap:12px;padding:14px 0;width:100%;height:auto;isolation:isolate}
+.eco-wires{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.eco-wire-lines path{stroke-dasharray:4 7;opacity:.7}
+.eco-wire-pulses path{stroke-dasharray:3 16;animation:eco-wire-travel 4.5s linear infinite;filter:drop-shadow(0 0 4px #b7ff3c)}
+@keyframes eco-wire-travel{to{stroke-dashoffset:-76}}
+.glass.eco-node{position:relative;left:auto;top:auto;z-index:1;width:100%;height:68px;min-width:0;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;border-radius:15px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 8px 20px rgba(0,0,0,.22);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.glass.eco-node:hover{transform:translateY(-3px);border-color:rgba(183,255,60,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 12px 24px rgba(0,0,0,.3),0 0 18px rgba(183,255,60,.1)}
+.eco-node img,.eco-node svg{width:21px;height:21px;display:block;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.3))}
+.eco-node strong{font-size:11px;font-weight:650;line-height:1.05;white-space:nowrap}
+.eco-node small{font-size:8px;line-height:1.1;color:rgba(255,255,255,.56);white-space:nowrap}
+.eco-node-icon{width:21px;height:21px;display:block}
 .eco-node-icon svg{width:100%;height:100%}
-.eco-human{left:28px;top:224px;border-color:rgba(183,255,60,.45)!important;background:linear-gradient(145deg,rgba(183,255,60,.17),rgba(255,255,255,.045))!important}
+.eco-human{border-color:rgba(183,255,60,.45)!important;background:linear-gradient(145deg,rgba(183,255,60,.17),rgba(255,255,255,.045))!important}
 .eco-human-icon,.eco-brain-icon{color:#c5ff72}
-.eco-brain{left:205px;top:224px}
-.eco-chatgpt{left:405px;top:53px}
-.eco-claude{left:405px;top:173px}
-.eco-python{left:405px;top:293px}
-.eco-n8n{left:405px;top:413px}
-.eco-html{left:620px;top:104px}
-.eco-css{left:620px;top:234px}
-.eco-js{left:620px;top:364px}
-.eco-github{left:810px;top:144px}
-.eco-vercel{left:810px;top:274px}
-.eco-gmail{left:810px;top:404px}
-.eco-board-bottom{padding-top:12px;border-top:1px solid rgba(255,255,255,.09);font-size:8px;letter-spacing:.1em}
-@media(max-width:680px){.ecosystem{padding:66px 14px 78px;gap:20px}.glass.eco-board{padding:14px 12px 12px;border-radius:22px}.eco-canvas{margin:0;width:980px}.eco-board-top,.eco-board-bottom{font-size:8px}.eco-board-meta{gap:6px}}
-@media(prefers-reduced-motion:reduce){.eco-wire-pulses path{animation:none;stroke-dasharray:none;opacity:.45}.glass.eco-node{transition:none}}
-
+.eco-board-bottom{padding-top:11px;border-top:1px solid rgba(255,255,255,.09);font-size:8px;letter-spacing:.09em}
+@media(max-width:680px){.ecosystem{padding:66px 14px 78px;gap:20px}.glass.eco-board{padding:13px 10px 11px;border-radius:21px}.eco-canvas{grid-template-rows:repeat(4,62px);gap:9px;padding:12px 0}.glass.eco-node{height:62px;border-radius:13px}.eco-node img,.eco-node svg,.eco-node-icon{width:19px;height:19px}.eco-node strong{font-size:10px}.eco-node small{font-size:7px}.eco-board-top,.eco-board-bottom{font-size:7px;letter-spacing:.06em}.eco-board-meta{gap:5px}.eco-board-meta b{font-size:7px;padding:4px 6px}}
+@media(max-width:360px){.eco-node small{font-size:6.5px}.eco-canvas{gap:7px}.glass.eco-board{padding-left:8px;padding-right:8px}}
+@media(prefers-reduced-motion:reduce){.eco-wire-pulses path{animation:none;stroke-dasharray:none;opacity:.4}.glass.eco-node{transition:none}}
 .skills{position:relative;overflow:hidden;isolation:isolate;padding:96px 20px 120px;display:flex;flex-direction:column;align-items:center;gap:22px}
 .skills .blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.4;animation:float 12s ease-in-out infinite}
 .skills .b1{width:46vmax;height:46vmax;left:-12vmax;top:8%;background:radial-gradient(circle,#3fe05a,transparent 68%)}
@@ -231,22 +219,22 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
       <span class="eco-board-label"><i></i> WORKFLOW MAP</span>
       <span class="eco-board-meta">PERSONAL TECH STACK <b>12 NODES</b></span>
     </div>
-    <div class="eco-scroll" tabindex="0" aria-label="Scrollable workflow diagram">
-      <div class="eco-canvas">
-        <svg class="eco-wires" viewBox="0 0 980 530" role="img" aria-label="Connections between Human, AI tools, development languages and deployment tools">
+    <div class="eco-canvas" aria-label="All workflow nodes and their connections">
+        <svg class="eco-wires" viewBox="0 0 900 340" preserveAspectRatio="none" role="img" aria-label="Connections between Human, AI tools, development languages and deployment tools">
           <defs>
             <linearGradient id="eco-wire-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B7FF3C" stop-opacity=".65"/><stop offset="1" stop-color="#42E6C4" stop-opacity=".55"/></linearGradient>
           </defs>
           <g fill="none" stroke="url(#eco-wire-gradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="eco-wire-lines">
-            <path d="M168 265 H205"/>
-            <path d="M345 265 H375 V94 H405 M375 265 V214 H405 M375 265 V334 H405 M375 265 V454 H405"/>
-            <path d="M545 94 H590 V145 H620 M545 214 H590 V145 M545 334 H590 V275 H620 M545 454 H590 V405 H620"/>
-            <path d="M760 145 H790 V185 H810 M760 275 H790 V315 H810 M760 405 H790 V445 H810"/>
-            <path d="M880 225 V275"/>
-            <path d="M880 355 V405"/>
+            <path d="M150 40 C150 56 450 56 450 40 M450 40 C450 58 750 58 750 40"/>
+            <path d="M150 40 C150 100 150 100 150 125 M450 40 C450 100 450 100 450 125 M750 40 C750 100 750 100 750 125"/>
+            <path d="M150 125 C150 150 450 150 450 125 M450 125 C450 150 750 150 750 125"/>
+            <path d="M150 125 C150 190 150 190 150 210 M450 125 C450 190 450 190 450 210 M750 125 C750 190 750 190 750 210"/>
+            <path d="M150 210 C150 235 450 235 450 210 M450 210 C450 235 750 235 750 210"/>
+            <path d="M150 210 C150 275 150 275 150 295 M450 210 C450 275 450 275 450 295 M750 210 C750 275 750 275 750 295"/>
+            <path d="M150 295 C150 320 450 320 450 295 M450 295 C450 320 750 320 750 295"/>
           </g>
           <g class="eco-wire-pulses" fill="none" stroke="#D5FF8B" stroke-width="2.5" stroke-linecap="round">
-            <path d="M168 265 H205 M345 265 H375 V94 H405 M545 94 H590 V145 H620 M760 145 H790 V185 H810"/>
+            <path d="M150 40 C150 56 450 56 450 40 M450 40 C450 58 750 58 750 40 M450 125 C450 150 750 150 750 125 M150 210 C150 235 450 235 450 210 M450 295 C450 320 750 320 750 295"/>
           </g>
         </svg>
         <article class="glass eco-node eco-human" aria-label="Human: ideas and direction">
@@ -297,9 +285,8 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
           <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Gmail</strong><small>Communication</small>
         </article>
-      </div>
     </div>
-    <div class="eco-board-bottom"><span>DRAG / SCROLL TO EXPLORE</span><span>CONCEPTUAL WORKFLOW · NOT LIVE INTEGRATIONS</span></div>
+    <div class="eco-board-bottom"><span>12 CONNECTED NODES</span><span>CONCEPTUAL WORKFLOW · NOT LIVE INTEGRATIONS</span></div>
   </div>
 </section>
 <section class="skills" id="skills">
