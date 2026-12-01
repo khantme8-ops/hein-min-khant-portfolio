@@ -252,38 +252,7 @@ if(track){Array.from(track.children).forEach(function(node){track.appendChild(no
     pre.textContent='';
     value.split('\n').forEach(function(line,index){
       if(index)pre.appendChild(document.createTextNode('\n'));
-      if(line.charAt(0)==='
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){draw(full);return;}
-  var i=0;
-  function step(){
-    if(i>full.length){setTimeout(function(){i=0;step();},3200);return;}
-    draw(full.slice(0,i));
-    var ch=full.charAt(i-1);i++;
-    setTimeout(step,ch==='\n'?520:55);
-  }
-  step();
-})();
-</script>
-<script>
-(function(){
-  var els=document.querySelectorAll('.skills .intro,.skills .card,.contact .intro,.ccard,.foot');
-  if(!('IntersectionObserver' in window)||!els.length)return;
-  var kids=new Map();
-  els.forEach(function(el){
-    var p=el.parentNode,n=kids.get(p)||0;kids.set(p,n+1);
-    el.style.setProperty('--d',(n*0.1)+'s');
-    el.classList.add('reveal');
-  });
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
-  },{threshold:0.15,rootMargin:'0px 0px -6% 0px'});
-  els.forEach(function(el){io.observe(el);});
-})();
-</script>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="e9aa34b4-46f5-4f3f-8f17-2de0d9f5a1a3"></script>
-</body>
-</html>
-||line.charAt(0)==='\u2713'){
+      if(line.charAt(0)==='\u2713'){
         var marker=document.createElement('span');
         marker.className='p';
         marker.textContent=line.charAt(0);
@@ -303,7 +272,8 @@ if(track){Array.from(track.children).forEach(function(node){track.appendChild(no
   function step(){
     if(i>full.length){setTimeout(function(){i=0;step();},3200);return;}
     draw(full.slice(0,i));
-    var ch=full.charAt(i-1);i++;
+    var ch=full.charAt(i);
+    i++;
     setTimeout(step,ch==='\n'?520:55);
   }
   step();
