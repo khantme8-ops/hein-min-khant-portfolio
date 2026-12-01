@@ -83,13 +83,13 @@ p{margin:30px 0 0;max-width:520px;font-size:15px;line-height:1.55;color:var(--mu
 .eco-stage-label{color:rgba(255,255,255,.48);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
 .eco-node-row{position:relative;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
 .eco-node-row::before{content:"";position:absolute;left:8%;right:8%;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(183,255,60,.24),rgba(66,230,196,.24),transparent);pointer-events:none}
-.eco-node{z-index:1;min-height:112px;padding:17px 12px 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border-color:rgba(255,255,255,.19);box-shadow:inset 0 1px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(255,255,255,.06),0 12px 28px rgba(0,0,0,.24);transition:transform .28s,border-color .28s,box-shadow .28s}
-.eco-node:hover{transform:translateY(-5px);border-color:rgba(183,255,60,.48);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 32px rgba(0,0,0,.34),0 0 22px rgba(183,255,60,.08)}
+.glass.eco-node{z-index:1;min-height:112px;padding:17px 12px 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border-color:rgba(255,255,255,.19);box-shadow:inset 0 1px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(255,255,255,.06),0 12px 28px rgba(0,0,0,.24);transition:transform .28s,border-color .28s,box-shadow .28s}
+.glass.eco-node:hover{transform:translateY(-5px);border-color:rgba(183,255,60,.48);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 32px rgba(0,0,0,.34),0 0 22px rgba(183,255,60,.08)}
 .eco-node img,.eco-node svg{width:28px;height:28px;display:block;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(0,0,0,.28))}
 .eco-node strong{font-size:13px;font-weight:600;line-height:1.1}
 .eco-node small{font-size:10px;line-height:1.3;color:rgba(255,255,255,.56)}
-.eco-node--core{border-color:rgba(183,255,60,.38);background:linear-gradient(145deg,rgba(183,255,60,.13),rgba(255,255,255,.035))}
-.eco-node--core svg{color:#c4ff72}
+.glass.eco-node--core{border-color:rgba(183,255,60,.38);background:linear-gradient(145deg,rgba(183,255,60,.13),rgba(255,255,255,.035))}
+.glass.eco-node--core svg{color:#c4ff72}
 .eco-node-row--two{max-width:460px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .eco-node-row--three{max-width:690px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .eco-connector{position:relative;width:1px;height:34px;margin:2px 0;background:linear-gradient(to bottom,rgba(183,255,60,.08),rgba(183,255,60,.5),rgba(66,230,196,.12));overflow:hidden}
@@ -257,7 +257,7 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
           <strong>HTML</strong><small>Structure</small>
         </article>
         <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/css/1572B6" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <img src="https://cdn.simpleicons.org/css3/1572B6" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>CSS</strong><small>Visual design</small>
         </article>
         <article class="glass eco-node">
