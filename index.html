@@ -68,37 +68,51 @@ p{margin:30px 0 0;max-width:520px;font-size:15px;line-height:1.55;color:var(--mu
 .cta.glass-btn svg{width:16px;height:16px;flex:none}
 @media (max-width:560px){nav{gap:20px}nav a{font-size:15px}p{font-size:14px}}
 
-/* Tech ecosystem — liquid-glass workflow map */
-.ecosystem{position:relative;isolation:isolate;overflow:hidden;padding:88px 20px 104px;display:flex;flex-direction:column;align-items:center;gap:24px}
-.ecosystem::before,.ecosystem::after{content:"";position:absolute;z-index:-1;width:34vmax;height:34vmax;border-radius:50%;filter:blur(90px);opacity:.16;pointer-events:none}
-.ecosystem::before{left:-18vmax;top:18%;background:#aaff42}
-.ecosystem::after{right:-18vmax;bottom:4%;background:#38d9c2}
-.eco-intro{max-width:760px;padding:34px 28px;text-align:center}
+/* Single-card n8n-inspired liquid-glass ecosystem */
+.ecosystem{position:relative;isolation:isolate;overflow:hidden;padding:82px 20px 96px;display:flex;flex-direction:column;align-items:center;gap:25px}
+.ecosystem::before,.ecosystem::after{content:"";position:absolute;z-index:-1;width:34vmax;height:34vmax;border-radius:50%;filter:blur(100px);opacity:.13;pointer-events:none}
+.ecosystem::before{left:-18vmax;top:15%;background:#aaff42}
+.ecosystem::after{right:-18vmax;bottom:0;background:#38d9c2}
+.eco-heading{width:100%;max-width:760px;text-align:center}
 .eco-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:#c5ff72;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .eco-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#b7ff3c;box-shadow:0 0 12px #b7ff3c}
-.eco-intro h2{margin:0;font-size:clamp(27px,4.2vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.08}
-.eco-intro p{margin:13px auto 0;max-width:560px;font-size:14px;color:rgba(255,255,255,.76)}
-.eco-flow{width:100%;max-width:920px;display:flex;flex-direction:column;align-items:center}
-.eco-stage{width:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
-.eco-stage-label{color:rgba(255,255,255,.48);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
-.eco-node-row{position:relative;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
-.eco-node-row::before{content:"";position:absolute;left:8%;right:8%;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(183,255,60,.24),rgba(66,230,196,.24),transparent);pointer-events:none}
-.glass.eco-node{z-index:1;min-height:112px;padding:17px 12px 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border-color:rgba(255,255,255,.19);box-shadow:inset 0 1px 0 rgba(255,255,255,.36),inset 0 -1px 0 rgba(255,255,255,.06),0 12px 28px rgba(0,0,0,.24);transition:transform .28s,border-color .28s,box-shadow .28s}
-.glass.eco-node:hover{transform:translateY(-5px);border-color:rgba(183,255,60,.48);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 32px rgba(0,0,0,.34),0 0 22px rgba(183,255,60,.08)}
-.eco-node img,.eco-node svg{width:28px;height:28px;display:block;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(0,0,0,.28))}
-.eco-node strong{font-size:13px;font-weight:600;line-height:1.1}
-.eco-node small{font-size:10px;line-height:1.3;color:rgba(255,255,255,.56)}
-.glass.eco-node--core{border-color:rgba(183,255,60,.38);background:linear-gradient(145deg,rgba(183,255,60,.13),rgba(255,255,255,.035))}
-.glass.eco-node--core svg{color:#c4ff72}
-.eco-node-row--two{max-width:460px;grid-template-columns:repeat(2,minmax(0,1fr))}
-.eco-node-row--three{max-width:690px;grid-template-columns:repeat(3,minmax(0,1fr))}
-.eco-connector{position:relative;width:1px;height:34px;margin:2px 0;background:linear-gradient(to bottom,rgba(183,255,60,.08),rgba(183,255,60,.5),rgba(66,230,196,.12));overflow:hidden}
-.eco-connector::after{content:"";position:absolute;left:-2px;top:-7px;width:5px;height:10px;border-radius:5px;background:#c5ff72;box-shadow:0 0 10px #b7ff3c;animation:eco-flow-pulse 2.2s ease-in-out infinite}
-@keyframes eco-flow-pulse{0%{transform:translateY(0);opacity:0}18%{opacity:1}82%{opacity:1}100%{transform:translateY(40px);opacity:0}}
-.eco-note{margin:4px 0 0;max-width:620px;text-align:center;font-size:11px;line-height:1.5;color:rgba(255,255,255,.44)}
-@media(max-width:680px){.ecosystem{padding:68px 16px 82px;gap:20px}.eco-intro{padding:29px 20px}.eco-node-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.eco-node-row::before{left:10%;right:10%}.eco-node{min-height:104px;padding:15px 9px}.eco-node-row--two{max-width:360px}.eco-node-row--three{max-width:460px}}
-@media(max-width:360px){.eco-node-row{gap:8px}.eco-node{min-height:98px;padding:13px 6px}.eco-node strong{font-size:12px}.eco-node small{font-size:9px}}
-@media(prefers-reduced-motion:reduce){.eco-connector::after{animation:none;top:12px}.eco-node{transition:none}}
+.eco-heading h2{margin:0;font-size:clamp(27px,4.2vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.08}
+.eco-heading p{margin:13px auto 0;max-width:560px;font-size:14px;color:rgba(255,255,255,.7)}
+.glass.eco-board{width:100%;max-width:1080px;min-width:0;padding:17px 18px 14px;border:1px solid rgba(255,255,255,.18);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.32);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.eco-board-top,.eco-board-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;color:rgba(255,255,255,.48);font-size:9px;font-weight:700;letter-spacing:.13em}
+.eco-board-label{display:flex;align-items:center;gap:8px}
+.eco-board-label i{width:7px;height:7px;border-radius:50%;background:#b7ff3c;box-shadow:0 0 10px #b7ff3c}
+.eco-board-meta{display:flex;align-items:center;gap:10px}
+.eco-board-meta b{padding:5px 8px;border:1px solid rgba(183,255,60,.2);border-radius:20px;color:#c5ff72;font-size:8px}
+.eco-scroll{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:rgba(183,255,60,.35) transparent;overscroll-behavior-x:contain}
+.eco-canvas{position:relative;width:980px;height:530px;margin:0 auto}
+.eco-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.eco-wire-lines path{stroke-dasharray:5 7;opacity:.72}
+.eco-wire-pulses path{stroke-dasharray:3 18;animation:eco-wire-travel 3.8s linear infinite;filter:drop-shadow(0 0 4px #b7ff3c)}
+@keyframes eco-wire-travel{to{stroke-dashoffset:-84}}
+.glass.eco-node{position:absolute;z-index:1;width:140px;height:82px;padding:10px 9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;border-radius:17px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.25);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.glass.eco-node:hover{transform:translateY(-4px) scale(1.025);border-color:rgba(183,255,60,.52);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 14px 30px rgba(0,0,0,.35),0 0 22px rgba(183,255,60,.1)}
+.eco-node img,.eco-node svg{width:25px;height:25px;display:block;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(0,0,0,.3))}
+.eco-node strong{font-size:12px;font-weight:650;line-height:1.1}
+.eco-node small{font-size:9px;line-height:1.2;color:rgba(255,255,255,.55)}
+.eco-node-icon{width:25px;height:25px;display:block}
+.eco-node-icon svg{width:100%;height:100%}
+.eco-human{left:28px;top:224px;border-color:rgba(183,255,60,.45)!important;background:linear-gradient(145deg,rgba(183,255,60,.17),rgba(255,255,255,.045))!important}
+.eco-human-icon,.eco-brain-icon{color:#c5ff72}
+.eco-brain{left:205px;top:224px}
+.eco-chatgpt{left:405px;top:53px}
+.eco-claude{left:405px;top:173px}
+.eco-python{left:405px;top:293px}
+.eco-n8n{left:405px;top:413px}
+.eco-html{left:620px;top:104px}
+.eco-css{left:620px;top:234px}
+.eco-js{left:620px;top:364px}
+.eco-github{left:810px;top:144px}
+.eco-vercel{left:810px;top:274px}
+.eco-gmail{left:810px;top:404px}
+.eco-board-bottom{padding-top:12px;border-top:1px solid rgba(255,255,255,.09);font-size:8px;letter-spacing:.1em}
+@media(max-width:680px){.ecosystem{padding:66px 14px 78px;gap:20px}.glass.eco-board{padding:14px 12px 12px;border-radius:22px}.eco-canvas{margin:0;width:980px}.eco-board-top,.eco-board-bottom{font-size:8px}.eco-board-meta{gap:6px}}
+@media(prefers-reduced-motion:reduce){.eco-wire-pulses path{animation:none;stroke-dasharray:none;opacity:.45}.glass.eco-node{transition:none}}
 
 .skills{position:relative;overflow:hidden;isolation:isolate;padding:96px 20px 120px;display:flex;flex-direction:column;align-items:center;gap:22px}
 .skills .blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.4;animation:float 12s ease-in-out infinite}
@@ -207,85 +221,86 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
   </main>
 </div>
 <section class="ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
-  <div class="glass intro eco-intro">
+  <div class="eco-heading">
     <span class="eco-kicker">MY TECH ECOSYSTEM</span>
-    <h2 id="ecosystem-title">The tools behind the ideas.</h2>
-    <p>A visual map of the tools I explore and use across thinking, building and shipping digital projects.</p>
+    <h2 id="ecosystem-title">Connected ideas. Real outcomes.</h2>
+    <p>A snapshot of the tools in my creative and development workflow.</p>
   </div>
-  <div class="eco-flow" aria-label="Technology workflow map">
-    <div class="eco-stage">
-      <span class="eco-stage-label">01 / INPUT &amp; THINKING</span>
-      <div class="eco-node-row eco-node-row--two">
-        <article class="glass eco-node eco-node--core">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#B7FF3C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="User"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-3.5 3.3-5.3 7.5-5.3s6.8 1.8 7.5 5.3"/></svg>
-          <strong>Hein / User</strong><small>Ideas &amp; direction</small>
-        </article>
-        <article class="glass eco-node eco-node--core">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#B7FF3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Brain"><path d="M9 4.5A3 3 0 0 0 4 7a3.5 3.5 0 0 0 .4 6.8A3.5 3.5 0 0 0 9 19.5V4.5Zm6 0A3 3 0 0 1 20 7a3.5 3.5 0 0 1-.4 6.8 3.5 3.5 0 0 1-4.6 5.7V4.5ZM9 8H7m2 5H6m9-5h2m-2 5h3M12 3v18"/></svg>
-          <strong>Brain</strong><small>Planning &amp; problem solving</small>
-        </article>
-      </div>
+  <div class="glass eco-board" aria-label="Single-card node workflow diagram">
+    <div class="eco-board-top">
+      <span class="eco-board-label"><i></i> WORKFLOW MAP</span>
+      <span class="eco-board-meta">PERSONAL TECH STACK <b>12 NODES</b></span>
     </div>
-    <span class="eco-connector" aria-hidden="true"></span>
-    <div class="eco-stage">
-      <span class="eco-stage-label">02 / AI &amp; AUTOMATION</span>
-      <div class="eco-node-row">
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+    <div class="eco-scroll" tabindex="0" aria-label="Scrollable workflow diagram">
+      <div class="eco-canvas">
+        <svg class="eco-wires" viewBox="0 0 980 530" role="img" aria-label="Connections between Human, AI tools, development languages and deployment tools">
+          <defs>
+            <linearGradient id="eco-wire-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B7FF3C" stop-opacity=".65"/><stop offset="1" stop-color="#42E6C4" stop-opacity=".55"/></linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#eco-wire-gradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="eco-wire-lines">
+            <path d="M168 265 H205"/>
+            <path d="M345 265 H375 V94 H405 M375 265 V214 H405 M375 265 V334 H405 M375 265 V454 H405"/>
+            <path d="M545 94 H590 V145 H620 M545 214 H590 V145 M545 334 H590 V275 H620 M545 454 H590 V405 H620"/>
+            <path d="M760 145 H790 V185 H810 M760 275 H790 V315 H810 M760 405 H790 V445 H810"/>
+            <path d="M880 225 V275"/>
+            <path d="M880 355 V405"/>
+          </g>
+          <g class="eco-wire-pulses" fill="none" stroke="#D5FF8B" stroke-width="2.5" stroke-linecap="round">
+            <path d="M168 265 H205 M345 265 H375 V94 H405 M545 94 H590 V145 H620 M760 145 H790 V185 H810"/>
+          </g>
+        </svg>
+        <article class="glass eco-node eco-human" aria-label="Human: ideas and direction">
+          <span class="eco-node-icon eco-human-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-3.5 3.3-5.3 7.5-5.3s6.8 1.8 7.5 5.3"/></svg></span>
+          <strong>Human</strong><small>Ideas &amp; direction</small>
+        </article>
+        <article class="glass eco-node eco-brain" aria-label="Brain: planning and logic">
+          <span class="eco-node-icon eco-brain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5A3 3 0 0 0 4 7a3.5 3.5 0 0 0 .4 6.8A3.5 3.5 0 0 0 9 19.5V4.5Zm6 0A3 3 0 0 1 20 7a3.5 3.5 0 0 1-.4 6.8 3.5 3.5 0 0 1-4.6 5.7V4.5ZM9 8H7m2 5H6m9-5h2m-2 5h3M12 3v18"/></svg></span>
+          <strong>Brain</strong><small>Planning &amp; logic</small>
+        </article>
+        <article class="glass eco-node eco-chatgpt">
+          <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>ChatGPT</strong><small>AI assistant</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/anthropic/D97757" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-claude">
+          <img src="https://cdn.simpleicons.org/anthropic/D97757" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Claude</strong><small>AI thinking</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-python">
+          <img src="https://cdn.simpleicons.org/python/3776AB" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Python</strong><small>Programming</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-          <strong>n8n</strong><small>Workflow automation</small>
+        <article class="glass eco-node eco-n8n">
+          <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <strong>n8n</strong><small>Automation</small>
         </article>
-      </div>
-    </div>
-    <span class="eco-connector" aria-hidden="true"></span>
-    <div class="eco-stage">
-      <span class="eco-stage-label">03 / DEVELOPMENT</span>
-      <div class="eco-node-row eco-node-row--three">
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/html5/E44D26" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-html">
+          <img src="https://cdn.simpleicons.org/html5/E44D26" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>HTML</strong><small>Structure</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/css3/1572B6" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-css">
+          <img src="https://cdn.simpleicons.org/css3/1572B6" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>CSS</strong><small>Visual design</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-js">
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>JavaScript</strong><small>Interaction</small>
         </article>
-      </div>
-    </div>
-    <span class="eco-connector" aria-hidden="true"></span>
-    <div class="eco-stage">
-      <span class="eco-stage-label">04 / SHIP &amp; CONNECT</span>
-      <div class="eco-node-row eco-node-row--three">
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-github">
+          <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>GitHub</strong><small>Version control</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-vercel">
+          <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Vercel</strong><small>Deployment</small>
         </article>
-        <article class="glass eco-node">
-          <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="" aria-hidden="true" width="28" height="28" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <article class="glass eco-node eco-gmail">
+          <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Gmail</strong><small>Communication</small>
         </article>
       </div>
     </div>
+    <div class="eco-board-bottom"><span>DRAG / SCROLL TO EXPLORE</span><span>CONCEPTUAL WORKFLOW · NOT LIVE INTEGRATIONS</span></div>
   </div>
-  <p class="eco-note">A personal ecosystem map — connections represent my workflow, not live integrations.</p>
 </section>
 <section class="skills" id="skills">
   <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><span class="blob b3" aria-hidden="true"></span>
@@ -397,7 +412,7 @@ if(track){Array.from(track.children).forEach(function(node){track.appendChild(no
 </script>
 <script>
 (function(){
-  var els=document.querySelectorAll('.ecosystem .eco-intro,.ecosystem .eco-node,.skills .intro,.skills .card,.contact .intro,.ccard,.foot');
+  var els=document.querySelectorAll('.ecosystem .eco-heading,.ecosystem .eco-board,.skills .intro,.skills .card,.contact .intro,.ccard,.foot');
   if(!('IntersectionObserver' in window)||!els.length)return;
   var kids=new Map();
   els.forEach(function(el){
