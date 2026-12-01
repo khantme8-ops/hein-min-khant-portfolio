@@ -179,6 +179,41 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
 .reveal.in{opacity:1;animation:rise .95s cubic-bezier(.2,.8,.2,1) var(--d,0s) backwards}
 @keyframes rise{from{opacity:0;transform:translateY(46px) scale(.96)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.reveal,.reveal.in{opacity:1;animation:none}}
+
+/* Programming wisdom live quote showcase */
+.wisdom{position:relative;isolation:isolate;overflow:hidden;padding:74px 20px 82px;display:flex;flex-direction:column;align-items:center;gap:22px}
+.wisdom::before,.wisdom::after{content:"";position:absolute;z-index:-1;width:30vmax;height:30vmax;border-radius:50%;filter:blur(105px);opacity:.12;pointer-events:none}
+.wisdom::before{left:-17vmax;top:8%;background:#7189e5}
+.wisdom::after{right:-16vmax;bottom:-8%;background:#c17da9}
+.wisdom-heading{width:100%;max-width:760px;text-align:center}
+.wisdom-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:13px;color:#d9c5ff;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.wisdom-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:#c69aff;box-shadow:0 0 12px #c69aff}
+.wisdom-heading h2{margin:0;font-size:clamp(25px,4vw,38px);font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.wisdom-heading p{margin:12px auto 0;max-width:560px;font-size:13px;color:rgba(255,255,255,.68)}
+.glass.wisdom-card{position:relative;width:min(100%,900px);min-height:290px;padding:32px clamp(20px,5vw,54px) 24px;border:1px solid rgba(255,255,255,.2);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.035));box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.25);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.wisdom-card::before{content:"“";position:absolute;top:3px;left:25px;font-family:Georgia,serif;font-size:100px;line-height:1;color:rgba(194,168,255,.14);pointer-events:none}
+.wisdom-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;color:rgba(255,255,255,.5);font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.wisdom-live{display:inline-flex;align-items:center;gap:7px}
+.wisdom-live i{width:6px;height:6px;border-radius:50%;background:#b8f4dc;box-shadow:0 0 10px rgba(184,244,220,.8);animation:wisdom-pulse 1.8s ease-in-out infinite}
+@keyframes wisdom-pulse{50%{opacity:.35;transform:scale(.8)}}
+.wisdom-count{font-variant-numeric:tabular-nums}
+.wisdom-copy{position:relative;min-height:150px;display:flex;flex-direction:column;justify-content:center;transition:opacity .28s ease,transform .28s ease}
+.wisdom-copy.is-changing{opacity:0;transform:translateY(9px)}
+.wisdom-english{margin:0;color:#fff;font-size:clamp(19px,3.2vw,29px);font-weight:600;line-height:1.35;letter-spacing:-.025em;text-wrap:balance}
+.wisdom-myanmar{margin:14px 0 0;color:rgba(235,231,255,.82);font-size:clamp(13px,1.8vw,15px);line-height:1.8;text-wrap:pretty}
+.wisdom-author{display:flex;align-items:center;gap:9px;margin-top:18px;color:rgba(255,255,255,.76);font-size:11px;font-weight:650;letter-spacing:.04em}
+.wisdom-author::before{content:"";width:19px;height:1px;background:linear-gradient(90deg,#9aa9ff,#d59bc9)}
+.wisdom-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:21px}
+.wisdom-progress{height:2px;flex:1;overflow:hidden;border-radius:4px;background:rgba(255,255,255,.13)}
+.wisdom-progress span{display:block;width:10%;height:100%;border-radius:4px;background:linear-gradient(90deg,#8ca8ff,#c69aff,#e3a8cf);transition:width .35s ease}
+.wisdom-actions{display:flex;align-items:center;gap:7px}
+.wisdom-btn{width:32px;height:32px;padding:0;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:rgba(255,255,255,.07);color:#fff;font:inherit;font-size:14px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.wisdom-btn:hover{background:rgba(255,255,255,.16);border-color:rgba(205,187,255,.55);transform:translateY(-1px)}
+.wisdom-btn:focus-visible{outline:2px solid #d6c5ff;outline-offset:3px}
+.wisdom-btn.pause{width:auto;min-width:62px;padding:0 10px;border-radius:18px;font-size:9px;font-weight:700;letter-spacing:.06em}
+@media(max-width:680px){.wisdom{padding:58px 14px 64px;gap:18px}.glass.wisdom-card{min-height:310px;padding:25px 19px 19px;border-radius:22px}.wisdom-card::before{left:16px;font-size:78px}.wisdom-top{font-size:8px;margin-bottom:14px}.wisdom-copy{min-height:180px}.wisdom-english{font-size:21px}.wisdom-myanmar{font-size:13px;line-height:1.75}.wisdom-controls{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){.wisdom-live i{animation:none}.wisdom-copy,.wisdom-progress span,.wisdom-btn{transition:none}}
+
 </style>
 </head>
 <body>
@@ -220,6 +255,32 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
     <div class="glass term" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><pre id="term"></pre></div>
   </main>
 </div>
+<section class="wisdom" id="programming-wisdom" aria-labelledby="wisdom-title">
+  <div class="wisdom-heading">
+    <span class="wisdom-kicker">PROGRAMMING WISDOM · 10 QUOTES</span>
+    <h2 id="wisdom-title">Ideas that shape the way we code.</h2>
+    <p>Timeless thoughts from the people who helped shape computer science.</p>
+  </div>
+  <div class="glass wisdom-card" aria-label="Automatically rotating programming quotes">
+    <div class="wisdom-top">
+      <span class="wisdom-live"><i aria-hidden="true"></i> LIVE QUOTE</span>
+      <span class="wisdom-count" id="wisdom-count" aria-live="polite">01 / 10</span>
+    </div>
+    <div class="wisdom-copy" id="wisdom-copy" aria-live="polite" aria-atomic="true">
+      <p class="wisdom-english" id="wisdom-english">The best way to predict the future is to invent it.</p>
+      <p class="wisdom-myanmar" id="wisdom-myanmar">အနာဂတ်ကို ကြိုတင်ခန့်မှန်းဖို့ အကောင်းဆုံးနည်းလမ်းက ကိုယ်တိုင်ဖန်တီးလိုက်တာပဲ။</p>
+      <span class="wisdom-author" id="wisdom-author">Alan Kay · Computer Scientist</span>
+    </div>
+    <div class="wisdom-controls">
+      <div class="wisdom-progress" role="progressbar" aria-label="Quote progress" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1" id="wisdom-progress"><span id="wisdom-progress-fill"></span></div>
+      <div class="wisdom-actions">
+        <button class="wisdom-btn" type="button" id="wisdom-prev" aria-label="Previous quote" title="Previous quote">‹</button>
+        <button class="wisdom-btn pause" type="button" id="wisdom-pause" aria-pressed="false">PAUSE</button>
+        <button class="wisdom-btn" type="button" id="wisdom-next" aria-label="Next quote" title="Next quote">›</button>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
   <div class="eco-heading">
     <span class="eco-kicker">MY TECH ECOSYSTEM</span>
@@ -412,7 +473,60 @@ if(track){Array.from(track.children).forEach(function(node){track.appendChild(no
 </script>
 <script>
 (function(){
-  var els=document.querySelectorAll('.ecosystem .eco-heading,.ecosystem .eco-board,.skills .intro,.skills .card,.contact .intro,.ccard,.foot');
+  var card=document.querySelector('.wisdom-card');
+  if(!card)return;
+  var quotes=[
+    {en:'The best way to predict the future is to invent it.',mm:'အနာဂတ်ကို ကြိုတင်ခန့်မှန်းဖို့ အကောင်းဆုံးနည်းလမ်းက ကိုယ်တိုင်ဖန်တီးလိုက်တာပဲ။',author:'Alan Kay · Computer Scientist'},
+    {en:'Talk is cheap. Show me the code.',mm:'စကားပြောနေတာက လွယ်ပါတယ်။ ကိုယ်လုပ်နိုင်တာကို Code နဲ့ သက်သေပြပါ။',author:'Linus Torvalds · Creator of Linux'},
+    {en:'Premature optimization is the root of all evil.',mm:'မလိုအပ်သေးခင် ကြိုတင်ပြီး Performance ပိုကောင်းအောင် အလွန်အကျွံပြင်ဆင်ခြင်းက ပြဿနာများစွာရဲ့ အရင်းအမြစ် ဖြစ်နိုင်တယ်။',author:'Donald Knuth · Computer Scientist'},
+    {en:'Program testing can be used to show the presence of bugs, but never to show their absence.',mm:'Testing လုပ်ခြင်းက Bug ရှိနေကြောင်း သက်သေပြနိုင်ပေမဲ့ Bug လုံးဝမရှိတော့ကြောင်းတော့ အာမမခံနိုင်ဘူး။',author:'Edsger W. Dijkstra · Computer Scientist'},
+    {en:'The most dangerous phrase in the language is, “We’ve always done it this way.”',mm:'အန္တရာယ်အရှိဆုံး စကားတစ်ခွန်းကတော့ “ငါတို့ အမြဲတမ်း ဒီလိုပဲလုပ်လာတာ” ဆိုတဲ့ စကားပဲ။',author:'Grace Hopper · Computing Pioneer'},
+    {en:'Adding manpower to a late software project makes it later.',mm:'နောက်ကျနေတဲ့ Software Project တစ်ခုထဲကို လူအင်အားထပ်ထည့်လိုက်တာက ပိုပြီးနောက်ကျသွားစေနိုင်တယ်။',author:'Fred Brooks · Software Engineer'},
+    {en:'The art of programming is the art of organizing complexity.',mm:'Programming ဆိုတာ ရှုပ်ထွေးမှုတွေကို စနစ်တကျ စီမံခန့်ခွဲနိုင်တဲ့ အနုပညာတစ်ခုပါ။',author:'Edsger W. Dijkstra · Computer Scientist'},
+    {en:'There are two ways of constructing a software design. One way is to make it so simple that there are obviously no deficiencies.',mm:'Software Design ကောင်းတစ်ခုဆိုတာ ရှုပ်ထွေးအောင် ဖန်တီးထားတာမဟုတ်ဘဲ ချို့ယွင်းချက်တွေကို ရှင်းရှင်းလင်းလင်း မြင်နိုင်လောက်အောင် ရိုးရှင်းနေဖို့ပါ။',author:'C. A. R. Hoare · Computer Scientist'},
+    {en:'If you can’t program it, you haven’t understood it.',mm:'တစ်ခုခုကို Program အဖြစ် မရေးပြနိုင်သေးဘူးဆိုရင် အဲဒီအရာကို တကယ်နားလည်ပြီလို့ မဆိုနိုင်သေးဘူး။',author:'David Deutsch · Physicist'},
+    {en:'Simple things should be simple, complex things should be possible.',mm:'ရိုးရှင်းတဲ့အရာတွေကို ရိုးရှင်းစွာ လုပ်နိုင်ရမယ်။ ရှုပ်ထွေးတဲ့အရာတွေကိုလည်း ဖန်တီးနိုင်ဖို့ ဖြစ်နိုင်ခြေရှိရမယ်။',author:'Alan Kay · Computer Scientist'}
+  ];
+  var index=0,paused=false,timer=null,duration=7000;
+  var copy=document.getElementById('wisdom-copy');
+  var en=document.getElementById('wisdom-english');
+  var mm=document.getElementById('wisdom-myanmar');
+  var author=document.getElementById('wisdom-author');
+  var count=document.getElementById('wisdom-count');
+  var fill=document.getElementById('wisdom-progress-fill');
+  var progress=document.getElementById('wisdom-progress');
+  var pauseBtn=document.getElementById('wisdom-pause');
+  function paint(){
+    var q=quotes[index];
+    copy.classList.add('is-changing');
+    window.setTimeout(function(){
+      en.textContent=q.en;mm.textContent=q.mm;author.textContent=q.author;
+      count.textContent=String(index+1).padStart(2,'0')+' / '+String(quotes.length).padStart(2,'0');
+      progress.setAttribute('aria-valuenow',String(index+1));
+      fill.style.width=((index+1)/quotes.length*100)+'%';
+      copy.classList.remove('is-changing');
+    },260);
+  }
+  function stop(){if(timer){window.clearInterval(timer);timer=null;}}
+  function start(){stop();if(paused||document.hidden)return;timer=window.setInterval(function(){index=(index+1)%quotes.length;paint();},duration);}
+  function move(step){index=(index+step+quotes.length)%quotes.length;paint();start();}
+  document.getElementById('wisdom-prev').addEventListener('click',function(){move(-1);});
+  document.getElementById('wisdom-next').addEventListener('click',function(){move(1);});
+  pauseBtn.addEventListener('click',function(){
+    paused=!paused;
+    pauseBtn.textContent=paused?'PLAY':'PAUSE';
+    pauseBtn.setAttribute('aria-pressed',String(paused));
+    start();
+  });
+  document.addEventListener('visibilitychange',start);
+  card.addEventListener('mouseenter',stop);
+  card.addEventListener('mouseleave',start);
+  paint();start();
+})();
+</script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.wisdom .wisdom-heading,.wisdom .wisdom-card,.ecosystem .eco-heading,.ecosystem .eco-board,.skills .intro,.skills .card,.contact .intro,.ccard,.foot');
   if(!('IntersectionObserver' in window)||!els.length)return;
   var kids=new Map();
   els.forEach(function(el){
