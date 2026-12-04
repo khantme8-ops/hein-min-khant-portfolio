@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hein Min Khant – Website &amp; Mobile App Developer</title>
 <meta name="description" content="Hein Min Khant builds responsive websites and cross-platform mobile apps with modern web technologies and Flutter.">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#06172f">
 <link rel="canonical" href="https://hein-min-khant-portfolio.vercel.app/">
 <link rel="icon" type="image/jpeg" href="pf.jpg">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#000;--text:#fff;--muted:#e6ece8;--btn:#0b0b1a;
+:root{--bg:#06172f;--text:#fff;--muted:#e6f1ff;--btn:#10284b;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
 .skip-link{position:absolute;top:12px;left:12px;z-index:1000;padding:12px 16px;border-radius:8px;background:#fff;color:#000;font-weight:600;text-decoration:none;transform:translateY(-160%);transition:transform .2s}
@@ -31,7 +31,7 @@ body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family
 .glow{position:fixed;left:50%;bottom:-51vh;width:150vw;height:140vh;transform:translateX(-50%);filter:blur(26px);opacity:.34;z-index:-1;will-change:filter;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 6%);mask-image:linear-gradient(to bottom,transparent 0,#000 6%);
   animation:hue 14s ease-in-out infinite}
-.core{position:absolute;inset:30% 0 0 0;border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;background:linear-gradient(100deg,#354b85 0%,#514b8c 36%,#79577f 72%,#526c91 100%);animation:coremorph 9s ease-in-out infinite;will-change:transform,border-radius}
+.core{position:absolute;inset:30% 0 0 0;border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;background:linear-gradient(100deg,#123b70 0%,#15528a 36%,#276a9c 72%,#183f70 100%);animation:coremorph 9s ease-in-out infinite;will-change:transform,border-radius}
 .glow i{position:absolute;left:var(--x);bottom:var(--b);width:var(--w);height:var(--h);border-radius:50% 50% 50% 50% / 85% 85% 15% 15%;background:linear-gradient(to top,var(--c),rgba(145,150,255,0));transform-origin:50% 100%;transform:translateX(-50%);animation:flick var(--d) ease-in-out var(--dl) infinite;will-change:transform}
 @keyframes flick{0%,100%{transform:translateX(-50%) rotate(-4deg) scale(1,1)}25%{transform:translateX(-50%) rotate(5deg) scale(.82,1.4)}50%{transform:translateX(-50%) rotate(-2deg) scale(1.12,.78)}75%{transform:translateX(-50%) rotate(6deg) scale(.9,1.25)}}
 @keyframes coremorph{
@@ -40,8 +40,8 @@ body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family
   50%{transform:translateY(-2vh) scale(1.08) rotate(0deg);border-radius:45% 55% 40% 60% / 55% 70% 30% 45%}
   75%{transform:translateY(-5vh) scale(1.03) rotate(2deg);border-radius:40% 60% 50% 50% / 65% 50% 50% 35%}}
 .glow::before,.glow::after{content:"";position:absolute;border-radius:50%;filter:blur(24px);will-change:transform;z-index:1}
-.glow::before{width:48%;height:70%;left:6%;top:44%;background:radial-gradient(circle at 50% 50%,#8999df 0%,rgba(113,108,190,.3) 45%,transparent 72%);animation:driftA 7s ease-in-out infinite}
-.glow::after{width:46%;height:68%;right:4%;top:48%;background:radial-gradient(circle at 50% 50%,#c58ab8 0%,rgba(155,111,170,.28) 45%,transparent 72%);animation:driftB 8s ease-in-out infinite}
+.glow::before{width:48%;height:70%;left:6%;top:44%;background:radial-gradient(circle at 50% 50%,#8bcaff 0%,rgba(58,139,220,.3) 45%,transparent 72%);animation:driftA 7s ease-in-out infinite}
+.glow::after{width:46%;height:68%;right:4%;top:48%;background:radial-gradient(circle at 50% 50%,#8be2ff 0%,rgba(62,157,210,.28) 45%,transparent 72%);animation:driftB 8s ease-in-out infinite}
 @keyframes hue{0%,100%{filter:blur(34px) hue-rotate(0deg) saturate(1)}50%{filter:blur(40px) hue-rotate(10deg) saturate(.86)}}
 @keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18%,-14%) scale(1.25)}}
 @keyframes driftB{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(-20%,-10%) scale(.9)}}
@@ -200,9 +200,16 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
 @media(prefers-reduced-motion:reduce){.wisdom-stage,.wisdom-author{transition:none}.wisdom-english.is-typing::after,.wisdom-myanmar.is-typing::after{animation:none}}
 
 
+
+/* December winter theme: decorative snowflakes across the full page */
+.snowfall{position:fixed;inset:0;z-index:20;overflow:hidden;pointer-events:none;contain:strict}
+.snowflake{position:absolute;top:-12vh;left:var(--x);color:rgba(239,249,255,var(--opacity,.88));font-family:Georgia,serif;font-size:var(--size);line-height:1;text-shadow:0 0 7px rgba(170,220,255,.55),0 0 16px rgba(125,194,255,.28);will-change:transform;animation:snowflake-fall var(--duration) linear var(--delay) infinite}
+@keyframes snowflake-fall{0%{transform:translate3d(0,-8vh,0) rotate(0deg)}50%{transform:translate3d(var(--drift),48vh,0) rotate(180deg)}100%{transform:translate3d(calc(var(--drift) * -0.55),112vh,0) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.snowflake{animation:none;top:var(--rest-y);opacity:.28}.snowflake:nth-child(n+9){display:none}}
 </style>
 </head>
 <body>
+<div class="snowfall" id="snowfall" aria-hidden="true"></div>
 <a class="skip-link" href="#about">Skip to content</a>
 <div class="hero" id="home">
   <div class="glow" aria-hidden="true"><div class="core"></div>
@@ -392,6 +399,30 @@ p.appnote{margin:18px 0 0;max-width:420px;font-size:13px;line-height:1.5;color:r
   </div>
 </section>
 <footer class="foot">© 2020 / 2026 Hein Min Khant. All rights reserved.</footer>
+<script>
+/* Lightweight decorative cartoon snowflakes; no interaction or layout impact */
+(function(){
+  var layer=document.getElementById('snowfall');
+  if(!layer)return;
+  var shapes=['❄','❅','❆'];
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var count=reduced?8:34;
+  for(var i=0;i<count;i++){
+    var flake=document.createElement('span');
+    flake.className='snowflake';
+    flake.textContent=shapes[i%shapes.length];
+    var size=(12+Math.random()*19).toFixed(1)+'px';
+    var duration=(12+Math.random()*19).toFixed(1)+'s';
+    var delay=(-Math.random()*28).toFixed(1)+'s';
+    var drift=(Math.random()*90-45).toFixed(1)+'px';
+    var x=(Math.random()*100).toFixed(2)+'%';
+    var opacity=(.42+Math.random()*.5).toFixed(2);
+    var restY=(Math.random()*92).toFixed(1)+'vh';
+    flake.style.cssText='--size:'+size+';--duration:'+duration+';--delay:'+delay+';--drift:'+drift+';--x:'+x+';--opacity:'+opacity+';--rest-y:'+restY;
+    layer.appendChild(flake);
+  }
+})();
+</script>
 <script>
 document.querySelectorAll('.glass').forEach(function(el){
   el.addEventListener('pointermove',function(e){
