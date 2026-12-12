@@ -294,6 +294,19 @@ p{color:#5f6368}
 .foot{color:#80868b}
 .snowfall{display:none}
 @media(prefers-reduced-motion:reduce){.glass{transition:none}}
+
+/* Fixed ecosystem map: no horizontal dragging, with real brand icon assets */
+.eco-scroll{overflow:visible;overscroll-behavior:initial}
+.eco-canvas{width:100%;max-width:980px;height:auto;aspect-ratio:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:14px 0}
+.eco-wires{display:none}
+.glass.eco-node{position:relative!important;left:auto!important;top:auto!important;width:auto!important;height:92px!important;min-width:0;padding:10px 8px;gap:6px;border-radius:18px}
+.eco-node img,.eco-node svg{width:26px;height:26px}
+.eco-node strong{font-size:11px}.eco-node small{font-size:8px}
+.eco-human,.eco-brain,.eco-chatgpt,.eco-claude,.eco-python,.eco-n8n,.eco-html,.eco-css,.eco-js,.eco-github,.eco-vercel,.eco-gmail{grid-column:auto}
+.eco-human::after,.eco-brain::after,.eco-chatgpt::after,.eco-claude::after,.eco-python::after,.eco-n8n::after,.eco-html::after,.eco-css::after,.eco-js::after,.eco-github::after,.eco-vercel::after,.eco-gmail::after{position:absolute;top:8px;right:10px;font-size:7px;font-weight:700;letter-spacing:.08em;color:#80868b}
+.eco-human::after,.eco-brain::after{content:'IDEA'}.eco-chatgpt::after,.eco-claude::after{content:'AI'}.eco-python::after,.eco-n8n::after{content:'BUILD'}.eco-html::after,.eco-css::after,.eco-js::after{content:'WEB'}.eco-github::after,.eco-vercel::after,.eco-gmail::after{content:'SHIP'}
+.eco-human{border-top:3px solid #34a853!important}.eco-brain{border-top:3px solid #fbbc04!important}.eco-chatgpt{border-top:3px solid #4285f4!important}.eco-claude{border-top:3px solid #ea4335!important}.eco-python{border-top:3px solid #fbbc04!important}.eco-n8n{border-top:3px solid #ea4335!important}.eco-html{border-top:3px solid #ea4335!important}.eco-css{border-top:3px solid #4285f4!important}.eco-js{border-top:3px solid #fbbc04!important}.eco-github{border-top:3px solid #5f6368!important}.eco-vercel{border-top:3px solid #202124!important}.eco-gmail{border-top:3px solid #34a853!important}
+@media(max-width:680px){.eco-canvas{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px 0}.glass.eco-node{height:86px!important}.eco-node strong{font-size:10px}.eco-node small{font-size:7px}.eco-node img,.eco-node svg{width:23px;height:23px}}
 </style>
 </head>
 <body>
@@ -385,7 +398,7 @@ p{color:#5f6368}
           <strong>Brain</strong><small>Planning &amp; logic</small>
         </article>
         <article class="glass eco-node eco-chatgpt">
-          <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <img src="https://cdn.simpleicons.org/openai/202124" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>ChatGPT</strong><small>AI assistant</small>
         </article>
         <article class="glass eco-node eco-claude">
@@ -413,11 +426,11 @@ p{color:#5f6368}
           <strong>JavaScript</strong><small>Interaction</small>
         </article>
         <article class="glass eco-node eco-github">
-          <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <img src="https://cdn.simpleicons.org/github/202124" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>GitHub</strong><small>Version control</small>
         </article>
         <article class="glass eco-node eco-vercel">
-          <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <img src="https://cdn.simpleicons.org/vercel/202124" alt="" aria-hidden="true" width="25" height="25" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           <strong>Vercel</strong><small>Deployment</small>
         </article>
         <article class="glass eco-node eco-gmail">
@@ -426,7 +439,7 @@ p{color:#5f6368}
         </article>
       </div>
     </div>
-    <div class="eco-board-bottom"><span>DRAG / SCROLL TO EXPLORE</span><span>CONCEPTUAL WORKFLOW · NOT LIVE INTEGRATIONS</span></div>
+    <div class="eco-board-bottom"><span>STATIC WORKFLOW MAP</span><span>REAL BRAND ICONS · CONCEPTUAL FLOW</span></div>
   </div>
 </section>
 <section class="skills" id="skills">
@@ -473,7 +486,7 @@ p{color:#5f6368}
       <span><b>Facebook</b><small>Hein Min Khant</small></span>
     </a>
     <a class="glass ccard" href="https://github.com/khantme8-ops" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-      <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <img src="https://cdn.simpleicons.org/github/202124" alt="" aria-hidden="true" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <span><b>GitHub</b><small>khantme8-ops</small></span>
     </a>
     <a class="glass ccard" href="https://www.tiktok.com/@hmk7861" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
